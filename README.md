@@ -11,7 +11,7 @@
   <a href="https://jithin3290.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-Visit-12a08c?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
   <a href="https://www.linkedin.com/in/jithin-c-9bb421313/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:jithin3290@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="Jithin_C_Resume.pdf"><img src="https://img.shields.io/badge/Resume-View-12a08c?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" /></a>
+  <a href="assets/Jithin_C_Resume.pdf"><img src="https://img.shields.io/badge/Resume-View-12a08c?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" /></a>
 </div>
 
 <div align="center">
@@ -50,7 +50,7 @@ I'm **Jithin C**, a Python Developer focused on backend development, full-stack 
 - Integrated Azure Logic Apps for automated email notifications and OTP delivery.
 - Implemented reCAPTCHA, employee identity verification, and input validation.
 
-**3. AI Reporting Chatbot 
+**3. AI Reporting Chatbot**
 - Optimized AI prompts and query planning to improve database retrieval accuracy.
 - Enhanced date handling, schema mapping, and complex AND/OR filtering.
 - Eliminated result truncation and improved aggregation for accurate reporting across multiple business reports.
