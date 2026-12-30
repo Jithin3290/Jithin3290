@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 854 230" width="854" height="230">
+  <defs>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0b2828" />
+      <stop offset="50%" stop-color="#134e4a" />
+      <stop offset="100%" stop-color="#1b746d" />
+    </linearGradient>
+    <linearGradient id="wave-grad-1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0f3d3b" />
+      <stop offset="100%" stop-color="#228b82" />
+    </linearGradient>
+  </defs>
+
+  
+  <path fill="url(#wave-grad-1)" fill-opacity="0.35" d="M0,0 L854,0 L854,195 Q640,145 427,185 T0,180 Z" />
+
+  
+  <path fill="url(#bg-grad)" fill-opacity="0.6" d="M0,0 L854,0 L854,175 Q640,220 427,178 T0,192 Z" />
+
+  
+  <path fill="url(#bg-grad)" d="M0,0 L854,0 L854,182 Q640,152 427,184 T0,176 Z" />
+
+  
+  <text x="50%" y="98" text-anchor="middle" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif" font-size="48" font-weight="700" letter-spacing="0.5">
+    Jithin C
+  </text>
+
+  
+  <text x="50%" y="138" text-anchor="middle" fill="#e2f3f0" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="500" letter-spacing="0.3">
+    Software Engineer · AI &amp; Agentic Systems · Python Full-Stack
+  </text>
+</svg>
