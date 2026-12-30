@@ -1,0 +1,151 @@
+&#x20;\<div align="center">
+&#x20; \<img src="assets/header.svg" width="100%" alt="Jithin C" />
+\</div>
+
+\<p align="center">
+&#x20; \<img src="assets/typing.svg" alt="Python Developer | Backend Development | AI and Agentic Systems" />
+\</p>
+
+\<p align="center">
+&#x20; \<a href="[https://jithin3290.github.io/portfolio/](https://jithin3290.github.io/portfolio/)">\<img src="[https://img.shields.io/badge/Portfolio-12A08C?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-12A08C?style=for-the-badge\&logo=googlechrome\&logoColor=white)" alt="Portfolio" />\</a>
+&#x20; \<a href="[https://www.linkedin.com/in/jithin-c-9bb421313/](https://www.linkedin.com/in/jithin-c-9bb421313/)">\<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />\</a>
+&#x20; \<a href="mailto\:jithin3290\@gmail.com">\<img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email" />\</a>
+&#x20; \<a href="assets/Jithin_C_Resume.pdf">\<img src="[https://img.shields.io/badge/Resume-161B22?style=for-the-badge&logo=readthedocs&logoColor=white](https://img.shields.io/badge/Resume-161B22?style=for-the-badge\&logo=readthedocs\&logoColor=white)" alt="Resume" />\</a>
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=Jithin3290&label=Profile%20Views&color=12a08c&style=flat-square](https://komarev.com/ghpvc/?username=Jithin3290\&label=Profile%20Views\&color=12a08c\&style=flat-square)" alt="Profile views" />
+\</p>
+
+---
+
+## 👨‍💻 About Me
+
+- 🐍 Python Developer focused on backend engineering and full-stack applications.
+- 💼 Currently working at **SGSN Associates Pvt. Ltd.**
+- ⚙️ Building backend systems with Python, Django, DRF, and FastAPI.
+- 🤖 Exploring Agentic AI, MCP servers, AI agents, RAG, and LLM integrations.
+- 🗄️ Working with PostgreSQL, SQL Server, Redis, and Celery.
+- ☁️ Experience with AWS, Azure, Docker, and application deployment.
+- 🎯 Interested in Python backend and AI engineering opportunities.
+
+---
+
+## 💼 Experience
+
+**Python Developer | SGSN Associates Pvt. Ltd.**
+*August 2026 – Present*
+
+**🔐 Secure Portal | Secure Document Transfer**
+
+- Built secure employee-to-client document workflows using Azure Blob Storage and SQL Server.
+- Implemented OTP authentication, expiring access links, temporary SAS URLs, and automated notifications using Azure Logic Apps.
+
+**⚙️ ADP Payroll | API Integration & Error Tracking**
+
+- Migrated an existing payroll integration to FastAPI and Docker.
+- Implemented SQL Server-based API failure tracking with detailed response, employee, payroll-period, and HTTP status information.
+
+**📊 AI Reporting Chatbot | Query Optimization**
+
+- Optimized AI prompts and query planning to improve database retrieval accuracy.
+- Enhanced date handling, schema mapping, and complex AND/OR filtering.
+- Eliminated result truncation and improved aggregation for accurate business reporting.
+
+**🃏 Pokémon Card Price Scraper | Full-Stack Development**
+
+- Developed an automated pricing system using FastAPI, Playwright, Celery, Redis, SQL Server, and Docker.
+- Integrated TCGCSV and TCGplayer for product discovery, SKU mapping, and condition-specific pricing across 20,000+ cards.
+- Implemented scheduled price synchronization, historical tracking, and optimized bulk lookups.
+
+**Python Developer Intern | Bridgeon Solutions**
+*June 2025 – June 2026*
+
+- Developed REST APIs using Django, DRF, and FastAPI with JWT authentication and RBAC.
+- Implemented asynchronous processing using Celery, Redis, and AWS SQS.
+- Built real-time features using Django Channels and WebSockets.
+- Containerized and deployed applications using Docker, Nginx, and Gunicorn on AWS.
+
+---
+
+## 🚀 Projects
+
+**BidWise | AI-Powered Freelancing Marketplace**
+
+- Developed a microservices-based freelancing platform with job posting, bidding, and intelligent freelancer matching.
+- Built backend services using Django REST Framework and FastAPI.
+- Implemented semantic search and RAG using ChromaDB and Hugging Face embeddings.
+- Integrated real-time chat, bid updates, and notifications using WebSockets and Redis.
+
+[Frontend Repository](https://github.com/Jithin3290/Bidwise-frontend) · [Backend Repository](https://github.com/Jithin3290/Bidwise-backend)
+
+**DressHub | E-Commerce Application**
+
+- Built a full-stack e-commerce platform using React, Redux Toolkit, Django, and PostgreSQL.
+- Implemented product management, authentication, order processing, and Razorpay payments.
+- Integrated real-time notifications using Django Channels and Redis.
+- Deployed the backend on AWS EC2 and frontend on Vercel.
+
+[Frontend Repository](https://github.com/Jithin3290/dress-hub) · [Backend Repository](https://github.com/Jithin3290/dress-hub-backend)
+
+---
+
+## 🛠️ Tech Stack
+
+\<p align="center">
+&#x20; \<b>AI & Agents\</b>\<br />
+&#x20; \<img src="assets/iconic/chatgpt.svg" width="52" title="OpenAI API" alt="OpenAI API" />
+&#x20; \<img src="assets/iconic/claude.svg" width="52" title="Claude" alt="Claude" />
+&#x20; \<br />
+&#x20; \<sub>MCP Servers · AI Agents · Agentic AI · RAG · LangChain · ChromaDB · Hugging Face Embeddings · Prompt Engineering · Tool Calling\</sub>
+\</p>
+
+\<p align="center">
+&#x20; \<b>Backend & Frameworks\</b>\<br />
+&#x20; \<img src="assets/iconic/python.svg" width="52" title="Python" alt="Python" />
+&#x20; \<img src="assets/iconic/fastapi.svg" width="52" title="FastAPI" alt="FastAPI" />
+&#x20; \<img src="assets/iconic/django.svg" width="52" title="Django" alt="Django" />
+&#x20; \<img src="assets/iconic/js.svg" width="52" title="JavaScript" alt="JavaScript" />
+&#x20; \<br />
+&#x20; \<sub>Django REST Framework · REST APIs · JWT · OAuth · RBAC · Microservices · Celery · RabbitMQ\</sub>
+\</p>
+
+\<p align="center">
+&#x20; \<b>Data, Realtime & Frontend\</b>\<br />
+&#x20; \<img src="assets/iconic/postgresql.svg" width="52" title="PostgreSQL" alt="PostgreSQL" />
+&#x20; \<img src="assets/iconic/redis.svg" width="52" title="Redis" alt="Redis" />
+&#x20; \<img src="assets/iconic/websocket.svg" width="52" title="WebSockets" alt="WebSockets" />
+&#x20; \<img src="assets/iconic/react.svg" width="52" title="React" alt="React" />
+&#x20; \<img src="assets/iconic/redux.svg" width="52" title="Redux Toolkit" alt="Redux Toolkit" />
+&#x20; \<img src="assets/iconic/tailwind.svg" width="52" title="Tailwind CSS" alt="Tailwind CSS" />
+&#x20; \<br />
+&#x20; \<sub>SQL Server · SQLite · Django Channels · Redux Toolkit · Database Optimization\</sub>
+\</p>
+
+\<p align="center">
+&#x20; \<b>DevOps, Cloud & Tools\</b>\<br />
+&#x20; \<img src="assets/iconic/docker.svg" width="52" title="Docker" alt="Docker" />
+&#x20; \<img src="assets/iconic/aws.svg" width="52" title="AWS" alt="AWS" />
+&#x20; \<img src="assets/iconic/linux.svg" width="52" title="Linux" alt="Linux" />
+&#x20; \<img src="assets/iconic/git.svg" width="52" title="Git" alt="Git" />
+&#x20; \<img src="assets/iconic/github.svg" width="52" title="GitHub" alt="GitHub" />
+&#x20; \<img src="assets/iconic/postman.svg" width="52" title="Postman" alt="Postman" />
+&#x20; \<br />
+&#x20; \<sub>Azure · AWS EC2 · S3 · RDS · SQS · Lambda · Nginx · Gunicorn · CI/CD · Playwright · Web Scraping\</sub>
+\</p>
+
+---
+
+## 📊 GitHub Analytics
+
+\<p align="center">   \<picture>     \<source media="(prefers-color-scheme: dark)" srcset="[https://raw.githubusercontent.com/Jithin3290/Jithin3290/output/heatmap-dark.svg](https://raw.githubusercontent.com/Jithin3290/Jithin3290/output/heatmap-dark.svg)" />     \<source media="(prefers-color-scheme: light)" srcset="[https://raw.githubusercontent.com/Jithin3290/Jithin3290/output/heatmap-light.svg](https://raw.githubusercontent.com/Jithin3290/Jithin3290/output/heatmap-light.svg)" />     \<img src="[https://raw.githubusercontent.com/Jithin3290/Jithin3290/output/heatmap-dark.svg](https://raw.githubusercontent.com/Jithin3290/Jithin3290/output/heatmap-dark.svg)" width="100%" alt="Contribution heatmap" />   \</picture> \</p>
+
+\<p align="center">   \<img src="[https://raw.githubusercontent.com/Jithin3290/Jithin3290/output/stats.svg](https://raw.githubusercontent.com/Jithin3290/Jithin3290/output/stats.svg)" height="150" alt="GitHub stats" />   \<img src="[https://raw.githubusercontent.com/Jithin3290/Jithin3290/output/streak.svg](https://raw.githubusercontent.com/Jithin3290/Jithin3290/output/streak.svg)" height="150" alt="GitHub streak" /> \</p>
+
+\<p align="center">   \<img src="[https://raw.githubusercontent.com/Jithin3290/Jithin3290/output/top-langs.svg](https://raw.githubusercontent.com/Jithin3290/Jithin3290/output/top-langs.svg)" height="150" alt="Top languages" />   \<img src="[https://raw.githubusercontent.com/Jithin3290/Jithin3290/output/productive-time.svg](https://raw.githubusercontent.com/Jithin3290/Jithin3290/output/productive-time.svg)" height="150" alt="Productive time" /> \</p>
+
+\<p align="center">   \<picture>     \<source media="(prefers-color-scheme: dark)" srcset="[https://raw.githubusercontent.com/Jithin3290/Jithin3290/output/github-snake-dark.svg](https://raw.githubusercontent.com/Jithin3290/Jithin3290/output/github-snake-dark.svg)" />     \<source media="(prefers-color-scheme: light)" srcset="[https://raw.githubusercontent.com/Jithin3290/Jithin3290/output/github-snake.svg](https://raw.githubusercontent.com/Jithin3290/Jithin3290/output/github-snake.svg)" />     \<img src="[https://raw.githubusercontent.com/Jithin3290/Jithin3290/output/github-snake-dark.svg](https://raw.githubusercontent.com/Jithin3290/Jithin3290/output/github-snake-dark.svg)" width="100%" alt="GitHub contribution snake" />   \</picture> \</p>
+
+\<div align="center">   \<img src="assets/footer.svg" width="100%" alt="Footer" /> \</div>
+
+\<p align="center">   \<sub>Designed and maintained by Jithin C\</sub> \</p>
